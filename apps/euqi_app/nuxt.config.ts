@@ -34,6 +34,7 @@ const config: NuxtConfig = {
     host: 'localhost',
     port: 4200,
   },
+  modules: ['@pinia/nuxt'],
   typescript: {
     typeCheck: true,
     tsConfig: {
